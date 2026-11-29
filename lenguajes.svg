@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" role="img" aria-label="HTML5, CSS3 y JavaScript">
+  <rect width="600" height="160" rx="8" fill="#14284b"/>
+  <g font-family="Segoe UI, Tahoma, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(30,25)">
+      <path d="M0 0h110l-10 100-45 14-45-14z" fill="#e44d26"/>
+      <path d="M55 8v98l36-11 8-87z" fill="#f16529"/>
+      <text x="55" y="68" font-size="34" font-weight="700" fill="#fff">HTML</text>
+      <text x="55" y="132" font-size="14" fill="#c9d6ea">Estructura</text>
+    </g>
+    <g transform="translate(245,25)">
+      <path d="M0 0h110l-10 100-45 14-45-14z" fill="#1572b6"/>
+      <path d="M55 8v98l36-11 8-87z" fill="#33a9dc"/>
+      <text x="55" y="68" font-size="34" font-weight="700" fill="#fff">CSS</text>
+      <text x="55" y="132" font-size="14" fill="#c9d6ea">Estilos</text>
+    </g>
+    <g transform="translate(460,25)">
+      <rect width="110" height="100" rx="6" fill="#f7df1e"/>
+      <text x="55" y="68" font-size="40" font-weight="700" fill="#14284b">JS</text>
+      <text x="55" y="132" font-size="14" fill="#c9d6ea">Interacción</text>
+    </g>
+  </g>
+</svg>
